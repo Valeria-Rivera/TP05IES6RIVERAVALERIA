@@ -9,6 +9,8 @@ public class Main {
         double precioProducto = 980.05;
         String numeroTelefono = "3886129992";
         double coseno = Math.cos(0.10);
+   
+      
 
         System.out.println("País: " + pais);
         System.out.println("Edad de la persona: " + edadPersona);
@@ -23,4 +25,5 @@ public class Main {
         +  ", " + num5);
         System.out.println("El promedio es: " + promedio);
      }
+
 }
